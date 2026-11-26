@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gelson Pedro — Portfólio | Desenvolvimento de Sistemas</title>
+  <meta name="description" content="Portfólio pessoal de Gelson Pedro — Estudante de Desenvolvimento de Sistemas na ETEC Maria Augusta Saraiva. Tecnologia, educação, acessibilidade e inovação." />
+  <meta name="theme-color" content="#e9e9e9" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Fixed Paper Grid -->
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- Background Handwriting Coordinates & Scroll Compass -->
+  <div class="section--decor" aria-hidden="true">
+    <div class="decor__coords">
+      <span class="coord" data-atf style="left: 9%; top: 14%;">AO</span>
+      <span class="coord" data-atf style="left: 88%; top: 16%;">&lt;html&gt;</span>
+      <span class="coord" data-atf style="left: 5%; top: 34%;">PT</span>
+      <span class="coord" data-atf style="left: 91%; top: 42%;">Java</span>
+      <span class="coord" data-atf style="left: 8%; top: 70%;">CG</span>
+      <span class="coord" data-atf style="left: 86%; top: 74%;">Libras</span>
+      <span class="coord" style="left: 14%; top: 22%;">CSS</span>
+      <span class="coord" style="left: 82%; top: 26%;">ETEC</span>
+      <span class="coord" style="left: 5%; top: 52%;">Inova</span>
+      <span class="coord" style="left: 92%; top: 58%;">BR</span>
+      <span class="coord" style="left: 24%; top: 84%;">&lt;/&gt;</span>
+      <span class="coord" style="left: 74%; top: 86%;">01</span>
+    </div>
+  </div>
+
+  <div class="decor__compass" aria-hidden="true">
+    <span class="decor__compass-letter decor__compass-letter--n">N</span>
+    <span class="decor__compass-line"><span class="decor__compass-fill"></span></span>
+    <span class="decor__compass-letter decor__compass-letter--s">S</span>
+  </div>
+
+  <div id="app">
+
+    <!-- Scroll-Scrubbed Video Intro (First thing visible on load) -->
+    <section id="video-intro" class="video-scrolly" aria-label="Introdução em vídeo">
+      <div class="video-scrolly__stage">
+        <video
+          id="intro-video"
+          class="video-scrolly__media"
+          src="Camera_entering_office_and_rotat%E2%80%A6_d470db02.mp4"
+          muted
+          playsinline
+          preload="auto"
+          aria-label="Vídeo de abertura do portfólio"
+        ></video>
+        <div class="video-scrolly__vignette" aria-hidden="true"></div>
+        <div class="video-scrolly__hud">
+          <span class="video-scrolly__tag">Gelson Pedro · Portfólio 2026</span>
+          <a class="video-scrolly__skip" href="#hero">Pular intro ↓</a>
+        </div>
+        <div class="video-scrolly__cue" aria-hidden="true">
+          <span class="video-scrolly__cue-label">Role para acontecer</span>
+          <span class="video-scrolly__cue-line"><span class="video-scrolly__cue-dot"></span></span>
+        </div>
+        <div class="video-scrolly__progress" aria-hidden="true">
+          <span class="video-scrolly__progress-fill"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Header -->
+    <header id="header" class="section section--header">
+      <div class="header__brand">
+        <a class="header__logo" href="#hero">Gelson Pedro</a>
+        <span class="header__edition">Portfólio 2026</span>
+      </div>
+
+      <div class="header__menu">
+        <nav class="header__nav" aria-label="Navegação principal">
+          <a class="header__link header__link--active" href="#sobre">Sobre</a>
+          <a class="header__link" href="#projeto">Projeto</a>
+          <a class="header__link" href="#trajetoria">Trajetória</a>
+        </nav>
+
+        <button class="header__lang" type="button" aria-label="Idiomas falados: Português" aria-haspopup="dialog" aria-expanded="false">
+          <span class="header__lang-label">Pt</span>
+          <svg class="header__lang-caret" viewBox="0 0 8 7" aria-hidden="true" focusable="false">
+            <path d="M1 1.5 4 5.5 7 1.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="header__actions">
+        <a class="header__buy" href="#contato">Contato</a>
+        <span class="header__price">ETEC · 1º Ano</span>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="hero" class="section section--hero">
+      <p class="hero__kicker">Estudante de Desenvolvimento de Sistemas · Tecnologia · Inovação</p>
+
+      <div class="hero__stage">
+        <h1 class="hero__title" aria-label="Gelson Pedro">
+          <span class="hero__title-line">
+            <span class="hero__word-left">GEL</span>
+            <span class="hero__word-right">SON</span>
+          </span>
+          <span class="hero__title-line">
+            <span class="hero__word-left">PE</span>
+            <span class="hero__word-right">DRO</span>
+          </span>
+        </h1>
+
+        <!-- Editorial Geometric Emblem (replaces central hero sculpture) -->
+        <svg class="hero__emblem" viewBox="0 0 260 320" fill="none" aria-hidden="true">
+          <circle cx="130" cy="160" r="112" stroke="#000000" stroke-width="1.2" stroke-dasharray="4 6"/>
+          <circle cx="130" cy="160" r="82" fill="#e9e9e9" stroke="#00846a" stroke-width="1.8"/>
+          <path d="M98 128L66 160L98 192" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M162 128L194 160L162 192" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M142 114L118 206" stroke="#00846a" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M130 22V68M130 252V298M22 160H54M206 160H238" stroke="#000000" stroke-width="1"/>
+          <circle cx="130" cy="48" r="4" fill="#00846a"/>
+          <circle cx="130" cy="272" r="4" fill="#000000"/>
+        </svg>
+      </div>
+
+      <p class="hero__byline">
+        <em class="hero__byline-lead">De Angola, Portugal e Congo</em>
+        <span class="hero__byline-name">ao Brasil</span>
+      </p>
+
+      <a class="hero__scroll" href="#sobre" aria-label="Rolar para o conteúdo">
+        <span aria-hidden="true">
+          <span class="hero__scroll-letter">S</span>
+          <span class="hero__scroll-letter">C</span>
+          <span class="hero__scroll-letter">R</span>
+          <span class="hero__scroll-letter">O</span>
+          <span class="hero__scroll-letter">l</span>
+          <span class="hero__scroll-letter">l</span>
+        </span>
+        <svg class="hero__scroll-mouse" viewBox="0 0 192 192" fill="none" aria-hidden="true">
+          <path d="M96.4 23.5c25.5-.2 40.1 14.2 40 31.8 0 3.4.4 29.5.4 34.6-.1 8.8-.8 26-.8 34.7 0 8.5.4 38-39.7 37.4-36.8-.5-40.3-26.4-40.5-36.9-.2-13.9-.4-28.1-.3-35.7.1-7.7.8-31.9.8-34.4 0-15.8 13.8-31.2 39.6-31.5h.5z" stroke="#16161c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M136.7 75.1c-21.2 7.4-60.5 7.9-80.2-.7" stroke="#16161c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M96.3 29c8.1-.1 5.5 28.2 5.4 28.5-.1.1-10.9.3-11-.2 0-.7-1.9-28.2 5.6-28.3z" stroke="#16161c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M96.2 80.5V58.9M96.2 27.6v-3.8" stroke="#16161c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M103.9 171.8c-1.1 3.2-6.3 12-7.8 12-1.6 0-7.2-10.6-7.8-11.9" stroke="#16161c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M103.9 16.4c-1.1-3.2-6.3-12-7.8-12-1.6 0-7.2 10.6-7.8 11.9" stroke="#16161c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- Intro / Manifesto -->
+    <section id="sobre" class="section section--intro">
+      <div class="intro__meta">
+        <span class="intro__meta-item intro__meta-item--brand">Gelson Pedro.</span>
+        <span class="intro__meta-item intro__meta-item--theme">ETEC Maria Augusta Saraiva.</span>
+        <time id="live-date" class="intro__meta-item intro__meta-item--date">2026</time>
+        <span class="intro__meta-item intro__meta-item--place">Brasil · 2026</span>
+      </div>
+
+      <div class="intro__manifesto">
+        <p class="intro__paragraph">
+          <span class="word">Meu</span> <span class="word">nome</span> <span class="word">é</span>
+          <span class="word">Gelson</span> <span class="word">Pedro,</span> <span class="word">estudante</span>
+          <span class="word">do</span> <span class="word">curso</span> <span class="word">técnico</span>
+          <span class="word">de</span> <span class="word">Desenvolvimento</span> <span class="word">de</span>
+          <span class="word">Sistemas</span>
+          <span class="intro__inline-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 48" fill="none"><rect x="4" y="6" width="56" height="36" rx="4" stroke="#00846a" stroke-width="2"/><path d="M22 18l-8 6 8 6M42 18l8 6-8 6M35 16l-6 16" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="word">movido</span> <span class="word">por</span> <span class="word">curiosidade,</span>
+          <span class="word">dedicação</span> <span class="word">e</span> <span class="word">vontade</span>
+          <span class="word">de</span> <span class="word">aprender</span> <span class="word">para</span>
+          <span class="word">transformar</span> <span class="word">ideias</span> <span class="word">em</span>
+          <span class="word">projetos.</span>
+        </p>
+
+        <p class="intro__paragraph">
+          <span class="word">Já</span> <span class="word">morei</span> <span class="word">em</span>
+          <span class="word">Angola,</span> <span class="word">Portugal</span> <span class="word">e</span>
+          <span class="word">Congo,</span> <span class="word">e</span> <span class="word">atualmente</span>
+          <span class="word">moro</span> <span class="word">no</span> <span class="word">Brasil</span>
+          <span class="intro__inline-mark" aria-hidden="true">
+            <svg viewBox="0 0 56 48" fill="none"><circle cx="28" cy="24" r="18" stroke="#000" stroke-width="2"/><ellipse cx="28" cy="24" rx="9" ry="18" stroke="#00846a" stroke-width="1.8"/><path d="M10 24h36M14 15h28M14 33h28" stroke="#000" stroke-width="1.5"/></svg>
+          </span>
+          <span class="word">somando</span> <span class="word">culturas,</span> <span class="word">idiomas</span>
+          <span class="word">e</span> <span class="word">capacidade</span> <span class="word">de</span>
+          <span class="word">adaptação</span> <span class="word">à</span> <span class="word">inovação.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Project & Technical Matrix -->
+    <section id="projeto" class="section section--book">
+      <p class="book__meta">
+        <span class="book__meta-title">EchoMind</span>
+        <span class="book__meta-subline">Tecnologia. Educação. Acessibilidade. Inovação.</span>
+      </p>
+
+      <div class="book__grid">
+        <div class="book__left">
+          <div class="book__pricing">
+            <div class="book__pricing-head">
+              <span>Conhecimentos &amp; Formação</span>
+              <span>Status / Área</span>
+            </div>
+            <div class="book__row"><span class="book__row-label">HTML &amp; CSS</span><span class="book__row-price">Desenvolvimento Web</span></div>
+            <div class="book__row"><span class="book__row-label">Java</span><span class="book__row-price">Lógica de Programação</span></div>
+            <div class="book__row"><span class="book__row-label">Sistemas</span><span class="book__row-price">Noções &amp; Arquitetura</span></div>
+            <div class="book__row"><span class="book__row-label">Inova CPS</span><span class="book__row-price">Certificado</span></div>
+            <div class="book__row"><span class="book__row-label">ETEC Maria Augusta Saraiva</span><span class="book__row-price">1º Ano Integrado</span></div>
+
+            <a class="book__buy" href="#echomind-showcase">Explorar projeto EchoMind</a>
+          </div>
+          <p class="book__kindle-note">(*) Certificado no Inova CPS, entre outras formações e experiências práticas.</p>
+        </div>
+
+        <div class="book__content">
+          <h2 class="book__claim">
+            Educação acessível.<br />
+            Tecnologia que inclui.<br />
+            Soluções para o<br />
+            ambiente escolar.
+          </h2>
+
+          <div class="book__synopsis">
+            <p>
+              <em class="book__em">EchoMind</em> é um projeto educacional que explora o uso da tecnologia para promover
+              <em class="book__em">acessibilidade e inclusão no ambiente escolar</em>, conectando inovação e impacto social real.
+            </p>
+            <p>
+              O EchoMind busca desenvolver soluções que facilitem a experiência de aprendizagem, incluindo recursos voltados à acessibilidade e à <em class="book__em">Língua Brasileira de Sinais (Libras)</em>.
+            </p>
+            <p>
+              <em class="book__em">Objetivo profissional:</em> Busco oportunidades para desenvolver minhas habilidades na área de tecnologia, adquirir experiência prática e contribuir com projetos inovadores em Desenvolvimento de Sistemas.
+            </p>
+          </div>
+
+          <div class="book__project-actions">
+            <a class="book__project-btn" href="https://echomind-rho.vercel.app" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+          </div>
+
+          <div class="book__project-secondary">
+            <div class="book__project-secondary-info">
+              <h3 class="book__project-secondary-title">Dino Dash</h3>
+              <p class="book__project-secondary-desc">Jogo web interativo desenvolvido e publicado no GitHub Pages.</p>
+            </div>
+            <a class="book__project-btn" href="https://pedrogelson76.github.io/DINO-DASH/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+          </div>
+
+          <div id="echomind-showcase" class="book__showcase">
+            <div class="book__showcase-bar">
+              <span class="book__showcase-title">Destaques &amp; Credenciais</span>
+              <div class="book__arrows">
+                <button class="book__arrow book__arrow--prev is-disabled" type="button" aria-label="Cartão anterior" disabled>
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M19 12H5m0 0l6-6m-6 6l6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </button>
+                <button class="book__arrow book__arrow--next" type="button" aria-label="Próximo cartão">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="book__slider">
+              <div class="book__track">
+                <article class="book__slide-card" tabindex="0"
+                  data-zoom-tag="Projeto Principal · Educação"
+                  data-zoom-title="EchoMind — Acessibilidade &amp; Libras"
+                  data-zoom-body="Projeto educacional focado em acessibilidade e inclusão no ambiente escolar. Explora recursos digitais para apoiar a aprendizagem e aproximar estudantes com suporte à Língua Brasileira de Sinais (Libras).">
+                  <div>
+                    <span class="slide-card__tag">01 · Projeto Principal</span>
+                    <h3 class="slide-card__title">EchoMind</h3>
+                    <p class="slide-card__desc">Soluções tecnológicas para acessibilidade, aprendizagem inclusiva e apoio em Libras no ambiente escolar.</p>
+                  </div>
+                  <div class="slide-card__pills">
+                    <span class="slide-card__pill">Tecnologia</span>
+                    <span class="slide-card__pill">Educação</span>
+                    <span class="slide-card__pill">Libras</span>
+                  </div>
+                  <div class="slide-card__foot">
+                    <a class="slide-card__link" href="https://echomind-rho.vercel.app" target="_blank" rel="noopener noreferrer">Ver projeto ↗</a>
+                    <span>Ampliar</span>
+                  </div>
+                </article>
+
+                <article class="book__slide-card" tabindex="0"
+                  data-zoom-tag="02 · Projeto Web"
+                  data-zoom-title="Dino Dash — Jogo Web Interativo"
+                  data-zoom-body="Jogo web interativo desenvolvido para navegador, aplicando lógica de programação, HTML, CSS e JavaScript em uma experiência dinâmica publicada no GitHub Pages.">
+                  <div>
+                    <span class="slide-card__tag">02 · Projeto Web</span>
+                    <h3 class="slide-card__title">Dino Dash</h3>
+                    <p class="slide-card__desc">Jogo web interativo publicado no GitHub Pages com foco em dinamismo e lógica no navegador.</p>
+                  </div>
+                  <div class="slide-card__pills">
+                    <span class="slide-card__pill">HTML</span>
+                    <span class="slide-card__pill">CSS</span>
+                    <span class="slide-card__pill">Web</span>
+                  </div>
+                  <div class="slide-card__foot">
+                    <a class="slide-card__link" href="https://pedrogelson76.github.io/DINO-DASH/" target="_blank" rel="noopener noreferrer">Ver projeto ↗</a>
+                    <span>Ampliar</span>
+                  </div>
+                </article>
+
+                <article class="book__slide-card" tabindex="0"
+                  data-zoom-tag="03 · Base Técnica"
+                  data-zoom-title="Desenvolvimento Web &amp; Java"
+                  data-zoom-body="Fundamentos sólidos em HTML, CSS, Java e lógica de programação aplicados ao desenvolvimento web e noções de arquitetura de sistemas no curso técnico da ETEC Maria Augusta Saraiva.">
+                  <div>
+                    <span class="slide-card__tag">03 · Base Técnica</span>
+                    <h3 class="slide-card__title">Stack &amp; Lógica</h3>
+                    <p class="slide-card__desc">Construção de interfaces e lógica estruturada com foco em clareza, código limpo e evolução contínua.</p>
+                  </div>
+                  <div class="slide-card__pills">
+                    <span class="slide-card__pill">HTML</span>
+                    <span class="slide-card__pill">CSS</span>
+                    <span class="slide-card__pill">Java</span>
+                    <span class="slide-card__pill">Lógica</span>
+                  </div>
+                  <div class="slide-card__foot">
+                    <span>Clique para ampliar</span>
+                    <span>↗</span>
+                  </div>
+                </article>
+
+                <article class="book__slide-card" tabindex="0"
+                  data-zoom-tag="04 · Formação &amp; Reconhecimento"
+                  data-zoom-title="ETEC &amp; Certificado Inova CPS"
+                  data-zoom-body="Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas na ETEC Maria Augusta Saraiva (1º ano), somado à certificação no Inova CPS e participação em iniciativas de inovação.">
+                  <div>
+                    <span class="slide-card__tag">04 · Formação</span>
+                    <h3 class="slide-card__title">Inova CPS &amp; ETEC</h3>
+                    <p class="slide-card__desc">Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas com certificação no Inova CPS.</p>
+                  </div>
+                  <div class="slide-card__pills">
+                    <span class="slide-card__pill">ETEC 1º Ano</span>
+                    <span class="slide-card__pill">Inova CPS</span>
+                  </div>
+                  <div class="slide-card__foot">
+                    <span>Clique para ampliar</span>
+                    <span>↗</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <h3 id="contato" class="book__cta">Quer conversar sobre estágio, projetos ou tecnologia?</h3>
+          <form class="book__form" action="#" method="post">
+            <label class="book__form-label" for="contact-email">Seu e-mail</label>
+            <input class="book__input" id="contact-email" type="email" name="email" placeholder="Seu e-mail" autocomplete="email" required />
+            <span class="book__progress" aria-hidden="true"></span>
+            <button class="book__send" type="submit">Enviar</button>
+            <span class="book__status" role="status"></span>
+          </form>
+          <p class="book__consent">(*) Formulário interativo local com a animação oficial de envio do Design System.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trajectory, Languages & Competencies -->
+    <section id="trajetoria" class="section section--author">
+      <div class="author__layout">
+
+        <!-- Left Polaroids -->
+        <div class="author__side">
+          <figure class="author__polaroid" tabindex="0">
+            <div class="author__polaroid-frame">
+              <span class="polaroid__badge">AO</span>
+              <span class="polaroid__title">Angola</span>
+            </div>
+            <figcaption class="author__caption">
+              Primeiras vivências e cultura.
+              <span class="author__caption-date">ORIGEM</span>
+            </figcaption>
+          </figure>
+
+          <figure class="author__polaroid" tabindex="0">
+            <div class="author__polaroid-frame">
+              <span class="polaroid__badge">PT</span>
+              <span class="polaroid__title">Portugal</span>
+            </div>
+            <figcaption class="author__caption">
+              Adaptação e novos horizontes.
+              <span class="author__caption-date">VIVÊNCIA</span>
+            </figcaption>
+          </figure>
+
+          <figure class="author__polaroid" tabindex="0">
+            <div class="author__polaroid-frame">
+              <span class="polaroid__badge">INOVA</span>
+              <span class="polaroid__title">Inova CPS</span>
+            </div>
+            <figcaption class="author__caption">
+              Certificação em inovação e projetos.
+              <span class="author__caption-date">CERTIFICADO</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Center Editorial Bio -->
+        <div class="author__center">
+          <div class="author__photo" aria-hidden="true">GP</div>
+          <h2 class="author__heading">Trajetória</h2>
+          <p class="author__origin">AO · PT · CG · BR</p>
+
+          <div class="author__col">
+            <p class="author__bio">
+              Viver em <em>Angola, Portugal, Congo e Brasil</em> me ensinou a enxergar o mundo por múltiplas perspectivas — fortalecendo minha <em>comunicação multicultural</em> em Português, Francês, Lingala e Espanhol.
+            </p>
+            <p class="author__bio">
+              Como competências pessoais, trago <em>facilidade de adaptação, organização, responsabilidade, criatividade</em> e grande interesse em resolver problemas reais por meio da tecnologia.
+            </p>
+
+            <!-- Handwritten Signature SVG -->
+            <svg class="author__signature" viewBox="0 0 180 72" fill="none" aria-hidden="true">
+              <path d="M18 46c8-18 22-34 32-30 8 3-4 28-14 34-8 5-12-4-2-12 10-8 26-14 34-10 6 3-2 22 6 22 8 0 18-16 26-26 6-8 14-4 10 8-3 10-6 18 2 18 8 0 18-10 28-16 10-6 18-4 22-2" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M44 58c34-6 78-8 118-4" stroke="#00846a" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+
+            <p class="author__name">GELSON PEDRO</p>
+            <p class="author__role">ETEC Maria Augusta Saraiva · 1º Ano Técnico em Desenvolvimento de Sistemas</p>
+          </div>
+
+          <!-- Mobile Polaroids Strip -->
+          <div class="author__polaroids-mobile">
+            <figure class="author__polaroid" tabindex="0">
+              <div class="author__polaroid-frame"><span class="polaroid__badge">AO</span><span class="polaroid__title">Angola</span></div>
+              <figcaption class="author__caption">Primeiras vivências.<span class="author__caption-date">ORIGEM</span></figcaption>
+            </figure>
+            <figure class="author__polaroid" tabindex="0">
+              <div class="author__polaroid-frame"><span class="polaroid__badge">PT</span><span class="polaroid__title">Portugal</span></div>
+              <figcaption class="author__caption">Vivência europeia.<span class="author__caption-date">VIVÊNCIA</span></figcaption>
+            </figure>
+            <figure class="author__polaroid" tabindex="0">
+              <div class="author__polaroid-frame"><span class="polaroid__badge">CG</span><span class="polaroid__title">Congo</span></div>
+              <figcaption class="author__caption">Francês e Lingala.<span class="author__caption-date">CULTURA</span></figcaption>
+            </figure>
+            <figure class="author__polaroid" tabindex="0">
+              <div class="author__polaroid-frame"><span class="polaroid__badge">BR</span><span class="polaroid__title">Brasil</span></div>
+              <figcaption class="author__caption">Residência atual · ETEC.<span class="author__caption-date">ATUAL</span></figcaption>
+            </figure>
+            <figure class="author__polaroid" tabindex="0">
+              <div class="author__polaroid-frame"><span class="polaroid__badge">INOVA</span><span class="polaroid__title">Inova CPS</span></div>
+              <figcaption class="author__caption">Certificação e projetos.<span class="author__caption-date">CERTIFICADO</span></figcaption>
+            </figure>
+            <figure class="author__polaroid" tabindex="0">
+              <div class="author__polaroid-frame"><span class="polaroid__badge">4+</span><span class="polaroid__title">Idiomas</span></div>
+              <figcaption class="author__caption">PT · FR · LN · ES.<span class="author__caption-date">MULTICULTURAL</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Right Polaroids -->
+        <div class="author__side">
+          <figure class="author__polaroid" tabindex="0">
+            <div class="author__polaroid-frame">
+              <span class="polaroid__badge">CG</span>
+              <span class="polaroid__title">Congo</span>
+            </div>
+            <figcaption class="author__caption">
+              Contato com Francês e Lingala.
+              <span class="author__caption-date">CULTURA</span>
+            </figcaption>
+          </figure>
+
+          <figure class="author__polaroid" tabindex="0">
+            <div class="author__polaroid-frame">
+              <span class="polaroid__badge">BR</span>
+              <span class="polaroid__title">Brasil</span>
+            </div>
+            <figcaption class="author__caption">
+              Residência atual &amp; formação na ETEC.
+              <span class="author__caption-date">ATUAL</span>
+            </figcaption>
+          </figure>
+
+          <figure class="author__polaroid" tabindex="0">
+            <div class="author__polaroid-frame">
+              <span class="polaroid__badge">SOFT</span>
+              <span class="polaroid__title">Competências</span>
+            </div>
+            <figcaption class="author__caption">
+              Organização, criatividade e resolução.
+              <span class="author__caption-date">PERFIL</span>
+            </figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Closing Statement -->
+    <section id="objetivo" class="section section--claim">
+      <h2 class="claim__line claim__line--a">
+        <span class="word">Curiosidade,</span> <span class="word">código</span> <span class="word">e</span> <span class="word">inclusão:</span>
+      </h2>
+      <p class="claim__line claim__line--b">
+        <span class="word">pronto</span> <span class="word">para</span> <span class="word">construir</span> <span class="word">novos</span> <span class="word">sistemas.</span>
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section section--footer" aria-label="Rodapé">
+      <p class="footer__brand">Gelson Pedro.</p>
+
+      <nav class="footer__nav" aria-label="Links do rodapé">
+        <ul class="footer__nav-list">
+          <li><a class="footer__link" href="#sobre">Sobre mim</a></li>
+          <li><a class="footer__link" href="#projeto">EchoMind</a></li>
+          <li><a class="footer__link" href="#trajetoria">Trajetória</a></li>
+          <li>
+            <a class="footer__hello" href="#contato" aria-label="Enviar mensagem">
+              <svg class="footer__hello-script" viewBox="0 0 78 36" fill="none" aria-hidden="true">
+                <path d="M7 14.4C5.2 12.6 2.2 13.4 2 15.6C1.9 17.4 4.4 18 5.6 19.6C6.7 21.1 5.3 23.3 3 22.8C2.1 22.6 1.5 22 1.2 21.3M15.2 15.4C12.6 13.6 9.6 15.2 9.3 18.4C9 21.4 11.6 23.4 13.7 21.6C15 20.4 15.4 17.8 15.4 15.2C15.3 18.3 15.5 21.5 16.7 23.1C17.4 24 18.4 23.8 19 23M20.2 15.4C19.5 18 19.3 20.6 20.1 22.4C20.8 23.9 22.7 23.7 23.7 22C24.6 20.5 25.1 17.6 25.3 15.2C25.1 19 24.9 24.4 23.9 28.6C23.3 31.4 21.5 33.6 19.7 32.6C18.1 31.7 18.9 28.8 21.1 26.8C23.1 25 25.7 23.8 27.7 23.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M39.6 4.6C38.2 9.8 37 17 36.2 23.6C36.9 19.8 38.1 16.4 39.9 15.4C41.5 14.6 42.5 15.8 42.3 18C42.1 20 41.7 22 41.6 23.7M44.7 20.4C46.5 19.8 48.5 18.6 48.5 17C48.5 15.5 46.5 15.2 45.5 16.6C44.4 18.2 44.1 20.8 45 22.4C45.9 23.9 47.9 23.7 49.3 22.6M52.5 22.9C53.3 16.4 54.5 8.8 55.9 4.6C56.5 2.9 57.5 3.4 57.3 5C56.9 9.4 55.5 17 54.5 23.3C54.3 24.6 55.5 24.4 56.3 23.6M58.3 22.9C59.1 16.4 60.3 8.8 61.7 4.6C62.3 2.9 63.3 3.4 63.1 5C62.7 9.4 61.3 17 60.3 23.3C60.1 24.6 61.3 24.4 62.1 23.6M66.9 15.6C64.7 15.4 63.5 17.6 63.9 19.9C64.3 22.3 66.5 23.7 68.3 22.5C70.1 21.3 70.3 18.3 68.9 16.5C68.3 15.7 67.5 15.4 66.9 15.6C68.5 15.9 70.3 16.4 71.6 16.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="footer__follow">
+        <p class="footer__follow-title">Idiomas</p>
+        <ul class="footer__social">
+          <li>Português · Fluente</li>
+          <li>Francês · Intermediário</li>
+          <li>Lingala &amp; Espanhol</li>
+        </ul>
+      </div>
+
+      <p class="footer__copyright">© 2026 Gelson Pedro. Todos os direitos reservados.</p>
+
+      <div class="footer__mark-wrap" aria-hidden="true">
+        <svg class="footer__mark" viewBox="0 0 33 28" fill="none">
+          <path d="M11.5 26C9.5 23.5 7 20 5.2 15.8C4.3 13.6 3.6 10.8 4.4 9.6C5.2 8.4 6.8 8.9 7.4 10.6C8.1 12.7 8.5 14.8 9.2 16.6C9.1 13.4 9.2 9.2 10.2 6C10.7 4.3 12.6 4.2 13.1 6C13.8 8.6 13.7 12 13.9 15C14.6 12 15.6 8.2 17.2 5.6C18.2 4 20 4.4 20 6.2C20 9 19 12.4 18.4 15.4C19.8 13.2 21.6 10.8 23.6 9.4C25.2 8.3 26.6 9.5 25.8 11.3C24.4 14.5 22.2 17.4 21.2 20.4C20.4 22.9 18.5 25.4 15.5 25.9C14 26.1 12.6 26.3 11.5 26Z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M10.5 20.5C10.9 22 10.7 23.4 10 24.6M14 21C14.2 22.3 14 23.5 13.5 24.6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+          <path d="M27.5 7C29 5.6 29.8 3.8 29.8 2M30.4 9.2C32 7.6 32.7 5.4 32.7 3.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
+        </svg>
+      </div>
+
+      <p class="footer__credit">
+        Design System baseado em <span class="footer__credit-name">Money in Check</span>
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- Languages Overlay -->
+  <div id="language" class="language" role="dialog" aria-modal="true" aria-label="Idiomas falados por Gelson Pedro" aria-hidden="true">
+    <button id="lang-close" class="language__close" type="button">Fechar (Esc)</button>
+    <div class="language__canvas">
+      <p class="language__kicker">Idiomas &amp; Comunicação Multicultural</p>
+      <ul class="language__list">
+        <li><button class="language__item language__item--active" type="button" data-note="Português — Fluente (Brasil / Angola / Portugal)">Português</button></li>
+        <li><button class="language__item language__item--ghost" type="button" data-note="Français — Nível Intermediário (Congo)">Français</button></li>
+        <li><button class="language__item language__item--ghost" type="button" data-note="Lingala — Conhecimento cultural e comunicativo">Lingala</button></li>
+        <li><button class="language__item language__item--ghost" type="button" data-note="Español — Nível Básico">Español</button></li>
+      </ul>
+      <p id="lang-level" class="language__level">Português — Fluente (Brasil / Angola / Portugal)</p>
+    </div>
+  </div>
+
+  <!-- Card Zoom Modal -->
+  <div id="card-zoom" class="book-zoom" role="dialog" aria-modal="true" aria-labelledby="zoom-title" aria-hidden="true">
+    <div class="book-zoom__dialog">
+      <button id="zoom-close" class="book-zoom__close" type="button" aria-label="Fechar ampliação">×</button>
+      <p id="zoom-tag" class="book-zoom__tag"></p>
+      <h3 id="zoom-title" class="book-zoom__title"></h3>
+      <p id="zoom-body" class="book-zoom__body"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
